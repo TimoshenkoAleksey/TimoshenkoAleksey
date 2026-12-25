@@ -4,7 +4,7 @@
 
 - :mailbox: Я java разработчик <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30px">.
 
-- :mailbox: Как связаться со мной: [![Telegram Badge](https://img.shields.io/badge/-timoshenkoalexey-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/TimoshenkoAleksey_JavaDeveloper) 
+- :mailbox: Как связаться со мной: [![Telegram Badge](https://img.shields.io/badge/-TimoshenkoaAexey-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/TimoshenkoAleksey) 
 [![Yandex](https://img.shields.io/badge/-Yandex%20Mail-FF0000?style=flat&logo=mail.ru&logoColor=white)](mailto:timoshenkolexa2022@yandex.ru)
 [![Gmail Badge](https://img.shields.io/badge/-Gmail-red?style=flat&logo=Gmail&logoColor=white)](mailto:timoshenkolexa@gmail.com)
 
